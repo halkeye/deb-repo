@@ -1,4 +1,4 @@
 url:     "https://github.com/ajeetdsouza/zoxide/releases/download/v{{ version }}/zoxide_{{ version }}-1_{{ deb_architecture }}.deb"
 name:    "zoxide"
-version: "0.10.0" # repo: ajeetdsouza/zoxide
+version: "0.11.0" # repo: ajeetdsouza/zoxide
 type: deb
