@@ -1,0 +1,8 @@
+name:    "lazygit"
+url:     "https://github.com/jesseduffield/lazygit/releases/download/v{{ version }}/lazygit_{{ version }}_linux_{{ kubectx_architecture }}.tar.gz"
+version: "0.68.0" # repo: jesseduffield/lazygit
+type: release_asset
+move_rules:
+  - src_regex: lazygit$
+    dst: /usr/local/bin/lazygit
+    mode: 0755
